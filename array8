@@ -1,0 +1,12 @@
+void minMaxAverage(const vector<double>& a){
+    double mn = *min_element(a.begin(), a.end());
+    double mx = *max_element(a.begin(), a.end());
+
+    double arithmetic = (mn + mx) / 2.0;
+    double geometric = sqrt(mn * mx);
+
+    cout << "Min: " << mn << endl;
+    cout << "Max: " << mx << endl;
+    cout << "Ededi ortasi: " << arithmetic << endl;
+    cout << "Hendesi ortasi: " << geometric << endl;
+}
